@@ -1,0 +1,26 @@
+# Visual Studio build artifacts
+*.plg
+*.ncb
+*.suo
+*.vcproj.old
+*.sln.old
+
+# Build output
+release/
+urelease/
+Debug/
+Release/
+
+# CVS metadata (legacy)
+CVS/
+
+# Compiled binaries
+*.dll
+*.exe
+*.lib
+*.obj
+*.pch
+
+# OS
+Thumbs.db
+Desktop.ini
